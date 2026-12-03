@@ -56,4 +56,4 @@ No ads and no account. Rules and usage stay on the phone. Ripple sends one anony
 
 ## Feedback
 
-Open an issue on this repository, or read the [FAQ](https://ripplefocus.github.io/en/faq/?ref=gh-readme). Guides from the developer are at [ripple-focus-app.github.io](https://ripple-focus-app.github.io/?ref=gh-readme).
+Open an issue on this repository, read the [short FAQ](FAQ.md), or the [full FAQ](https://ripplefocus.github.io/en/faq/?ref=gh-readme). Guides from the developer are at [ripple-focus-app.github.io](https://ripple-focus-app.github.io/?ref=gh-readme).

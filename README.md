@@ -24,7 +24,7 @@ Ripple is not on Google Play yet. Install the signed APK from GitHub Releases.
 - Schedules, and one daily total shared by all limited apps
 - Quick focus: one tap to keep only your focus apps open for 25 minutes up to 2 hours
 - Blocks Shorts, Reels and similar feeds while leaving chats and long videos alone
-- Blocked websites
+- Blocked websites, including in the OPPO built-in browser
 - Timed pause: pause blocking for 10 minutes up to 3 hours and it turns itself back on. A short wait comes first and pauses are capped at 3 hours a day, so it does not turn into a way out
 - Strict mode: only an unlock code held by someone else can loosen rules, with at most 3 successful unlocks a day
 - Uninstall protection on Android 11 and up
@@ -32,6 +32,9 @@ Ripple is not on Google Play yet. Install the signed APK from GitHub Releases.
 - Split screen, floating windows and picture in picture are blocked too
 - On a tablet with an external display, apps are blocked on both screens
 - Usage calendar, plus sleep sounds and slow breathing on the block screen
+- In-app limit for WeChat Search, so searches inside WeChat are sent back when it is on
+- While Anti-Uninstall or Focus Mode is on, the system's autostart and background control pages can't be opened (vivo, OPPO, OnePlus, Xiaomi), and vivo Private Space is blocked during Complete Lock
+- Advanced Protection comes back faster after the phone restarts
 
 ## Why it asks for three permissions
 

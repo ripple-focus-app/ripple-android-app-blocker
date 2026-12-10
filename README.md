@@ -35,6 +35,8 @@ Ripple is not on Google Play yet. Install the signed APK from GitHub Releases.
 - In-app limit for WeChat Search, so searches inside WeChat are sent back when it is on
 - While Anti-Uninstall or Focus Mode is on, the system's autostart and background control pages can't be opened (vivo, OPPO, OnePlus, Xiaomi), and vivo Private Space is blocked during Complete Lock
 - Advanced Protection comes back faster after the phone restarts
+- Each app can be set to Only usable at these times, for example 09:00 to 12:00. It works with the daily limit: inside the window the app is usable up to its limit, outside it can't be opened. Default is all day
+- Built-in Wireless pairing in Enhanced Guard works on Android 12 and older
 
 ## Why it asks for three permissions
 

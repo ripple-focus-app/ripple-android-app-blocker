@@ -37,6 +37,9 @@ Ripple is not on Google Play yet. Install the signed APK from GitHub Releases.
 - Advanced Protection comes back faster after the phone restarts
 - Each app can be set to Only usable at these times, for example 09:00 to 12:00. It works with the daily limit: inside the window the app is usable up to its limit, outside it can't be opened. Default is all day
 - Built-in Wireless pairing in Enhanced Guard works on Android 12 and older
+- Special days: pick a range of dates and those days follow the weekday you choose, for schedules and per-weekday limits. Useful for make-up workdays and school breaks
+- Focus Mode can run until an end date you pick, up to 90 days, and a running long focus can be extended
+- Uninstall protection also covers Force stop on the Huawei and Honor battery details page, the Xiaomi built-in cleaner (only when Ripple is ticked) and End background running on the vivo battery page
 
 ## Why it asks for three permissions
 

@@ -40,6 +40,7 @@ Ripple is not on Google Play yet. Install the signed APK from GitHub Releases.
 - Special days: pick a range of dates and those days follow the weekday you choose, for schedules and per-weekday limits. Useful for make-up workdays and school breaks
 - Focus Mode can run until an end date you pick, up to 90 days, and a running long focus can be extended
 - Uninstall protection also covers Force stop on the Huawei and Honor battery details page, the Xiaomi built-in cleaner (only when Ripple is ticked) and End background running on the vivo battery page
+- v0.1.42 fixes: Open After Limit keeps its confirm button on screen when many apps are allowed, WeChat Scan and pay from a home screen shortcut work after the daily open limit is used up, vivo app encryption no longer triggers the Private Space block page, and uninstall protection covers Force stop on the new Xiaomi HyperOS app details page
 
 ## Why it asks for three permissions
 

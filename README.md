@@ -42,6 +42,7 @@ Ripple is not on Google Play yet. Install the signed APK from GitHub Releases.
 - Uninstall protection also covers Force stop on the Huawei and Honor battery details page, the Xiaomi built-in cleaner (only when Ripple is ticked) and End background running on the vivo battery page
 - v0.1.42 fixes: Open After Limit keeps its confirm button on screen when many apps are allowed, WeChat Scan and pay from a home screen shortcut work after the daily open limit is used up, vivo app encryption no longer triggers the Private Space block page, and uninstall protection covers Force stop on the new Xiaomi HyperOS app details page
 - v0.1.43: local 7-day usage suggestions for daily limits and focus schedules (never loosening existing rules), System Settings blocked during restricted periods and whole-phone rest breaks (with temporary access for Ripple's own setup flows, or configurable in the app list), stronger floating window, split-screen and app overlay blocking with audio pause, Anti-Uninstall blocking of Reset app preferences / Restore defaults confirmation dialogs, and a fix for text-only custom entries in reason review
+- v0.1.44: fixed today's usage for each app resetting to 0 minutes after the Ripple process is killed or restarted, and added 4 hours, 8 hours and 12 hours to the Wait a while duration (options are now 15 minutes, 30 minutes, 1 hour, 2 hours, 4 hours, 8 hours and 12 hours)
 
 ## Why it asks for three permissions
 
